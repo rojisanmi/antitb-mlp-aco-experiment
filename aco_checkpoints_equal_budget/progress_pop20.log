@@ -1,0 +1,2 @@
+15:51:10  === ACO | population_size=20 | device=cuda:0 | START ===
+21:51:19  === ACO | population_size=20 | DONE | best val_F1=0.7645 (fitness=1-F1=0.2355) | epoch=26 | duration=360.1 min ===
